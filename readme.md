@@ -1,3 +1,5 @@
+dostati tuto: https://github.com/Nichloya/slavja/releases
+
 **Slavja** (slavjanske jazyki) jest redaktor metoda vvoda (IME). Kod je izdělany umětnoju inteligencijeju :D, dlja člověčeskogo koda pogledite v větku "main" (jestli ona jestvuje).
 
 ```
